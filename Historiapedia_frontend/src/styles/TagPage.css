@@ -1,0 +1,29 @@
+main ul {
+    padding: 0px;
+}
+
+.tagForm * {
+    margin: 5px;
+}
+
+.tagForm {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.tagForm input,
+.tagForm textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.createTagForm {
+    margin-bottom: auto;
+    margin-top: 20px;
+}

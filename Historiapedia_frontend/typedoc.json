@@ -1,0 +1,3 @@
+{
+    "entryPoints": ["src/App.tsx", "src/components/*.tsx","src/components/contentPage_Components/*.tsx","src/pages/*.tsx","src/interfaces/*.tsx", "src/components/tag_components/*.tsx", "src/components/users_components/*.tsx"]
+}
